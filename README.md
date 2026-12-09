@@ -80,7 +80,15 @@ This profile documents my engineering journey through:
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-devshreykumar-181717?style=for-the-badge&logo=github)](https://github.com/devshreykumar)
+<p align="left">
+  <a href="https://www.linkedin.com/in/shrey-kumar-3919b13a0" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Shrey%20Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/devshreykumar">
+    <img src="https://img.shields.io/badge/GitHub-devshreykumar-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 
 ---
 
