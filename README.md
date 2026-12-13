@@ -1,6 +1,6 @@
-# Hi 👋, I'm Shrey Kumar
+# 
 
-<h3 align="center">Computer Science Engineer | Aspiring Software Development Engineer</h3>
+<h3 align="center">Hi 👋, I'm Shrey Kumar</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Aspiring+Software+Engineer;C%2B%2B+%26+DSA+Enthusiast;Code+%7C+Learn+%7C+Build+%7C+Innovate" />
