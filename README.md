@@ -35,7 +35,6 @@ I'm a **Computer Science and Engineering undergraduate** passionate about softwa
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering
 - 💼 Former Front-End Developer Intern at **NALCO**
-- 💻 Practicing Data Structures and Algorithms using C++
 - 🌐 Exploring Full-Stack Web Development
 - 🤖 Interested in Artificial Intelligence and emerging technologies
 - 🌱 Exploring Open-Source Development
@@ -102,12 +101,8 @@ I'm a **Computer Science and Engineering undergraduate** passionate about softwa
 
 ## 🎯 Currently Working On
 
-- 📚 Data Structures and Algorithms
-- 🧩 LeetCode Problem Solving
 - 🌐 Full-Stack Web Development
 - 🤖 AI-powered Software Projects
-- 🌍 Open-Source Contributions and GSoC Preparation
-- 💼 Software Engineering Placement Preparation
 
 ---
 
